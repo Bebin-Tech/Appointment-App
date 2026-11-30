@@ -6,7 +6,7 @@ A scheduling SaaS prototype with a **React.js frontend and Python FastAPI backen
 
 Requires Node.js 20.19+ or 22.12+, and Python 3.11+.
 
-From the project root, in PowerShell:
+From the project root, in PowerShell:  
 
 ```powershell
 python -m venv .venv
